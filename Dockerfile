@@ -1,11 +1,11 @@
-# 3.14.10-slim-trixie
-FROM python@sha256:9aaa474097d094040649f2162a627c0049b408f52138d980916788d80f04802f
+# 3.15.3-slim-trixie
+FROM python@sha256:b70a7fb3e60ceaf202ec9643be7d05cfddd334840ec58c54cda64242d743e41d
 
 WORKDIR /app
 COPY . .
 RUN pip install --no-cache-dir --upgrade pip
 RUN pip install --no-cache-dir -r requirements.txt
-RUN pip install --no-cache-dir gunicorn==26.2.0
+RUN pip install --no-cache-dir gunicorn==27.0.1
 
 # Create non-root user to run application
 RUN adduser --system --no-create-home flask-runner
