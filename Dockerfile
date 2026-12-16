@@ -1,5 +1,5 @@
-# 3.15.3-slim-trixie
-FROM python@sha256:b70a7fb3e60ceaf202ec9643be7d05cfddd334840ec58c54cda64242d743e41d
+# 3.14.11-slim-trixie
+FROM python@sha256:03d49e06b761277805c529646a538515c22d7b1e2240fc62b704b0e027a2ae2e
 
 WORKDIR /app
 COPY . .
